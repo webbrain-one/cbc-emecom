@@ -1,7 +1,9 @@
+
+
 Capacity, Bandwidth, and Compositionality in Emergent Language Learning
 ==================================
 Code repository of the models described in the paper accepted at AAMAS 2020 
-[Capacity, Bandwidth, and Compositionality in Emergent Language Learning](http://www.google.com "Capacity, Bandwidth, and Compositionality in Emergent Language Learning").
+[Capacity, Bandwidth, and Compositionality in Emergent Language Learning](http://www.ifaamas.org/Proceedings/aamas2020/pdfs/p1125.pdf).
 
 Dependencies
 ------------------
@@ -36,7 +38,7 @@ If you find the resources in this repository useful, please consider citing:
     isbn = {9781450375184},
     publisher = {International Foundation for Autonomous Agents and Multiagent Systems},
     address = {Richland, SC},
-    booktitle = {Proceedings of the 19th International Conference on Autonomous Agents and MultiAgent Systems},
+    booktitle = {Proceedings of the 19th International Conference on Autonomous Agents and Multiagent Systems},
     pages = {1125–1133},
     numpages = {9},
     keywords = {emergent languages, compositionality, multi-agent communication},
